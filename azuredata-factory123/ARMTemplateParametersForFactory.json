@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "azuredata-factory123"
+		},
+		"AzureDataLakeStorage1_accountKey": {
+			"value": ""
+		},
+		"AzureDatabricks1_accessToken": {
+			"value": ""
+		},
+		"AzureDataLakeStorage1_properties_typeProperties_url": {
+			"value": "https://azurestorageaccount52.dfs.core.windows.net/"
+		},
+		"AzureDatabricks1_properties_typeProperties_existingClusterId": {
+			"value": "0921-055701-hxjfwkgc"
+		},
+		"trigger1_properties_orderspipeline_parameters_filename": {
+			"value": "@triggerBody().fileName"
+		},
+		"trigger1_properties_typeProperties_scope": {
+			"value": "/subscriptions/b41ac736-1671-4724-a6f2-6080db61224b/resourceGroups/Azure-resource-group/providers/Microsoft.Storage/storageAccounts/azurestorageaccount52"
+		},
+		"trigger2_properties_paymentpipeline_parameters_filename": {
+			"value": "@triggerBody().fileName"
+		},
+		"trigger2_properties_typeProperties_scope": {
+			"value": "/subscriptions/b41ac736-1671-4724-a6f2-6080db61224b/resourceGroups/Azure-resource-group/providers/Microsoft.Storage/storageAccounts/azurestorageaccount52"
+		}
+	}
+}
