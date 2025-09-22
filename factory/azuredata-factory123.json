@@ -1,0 +1,9 @@
+{
+	"name": "azuredata-factory123",
+	"location": "chilecentral",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "772306b2-eba2-4a6c-81ec-efe210036d25",
+		"tenantId": "477314c4-d0b3-42bd-9855-e5d52bf6a1aa"
+	}
+}
